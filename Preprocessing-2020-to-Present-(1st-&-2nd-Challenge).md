@@ -1,3 +1,0 @@
-## First Challenge
-
-## Second Challenge
