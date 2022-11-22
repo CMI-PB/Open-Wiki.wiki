@@ -8,6 +8,7 @@ If you have write access to the spreadsheet then please add any potential contes
 
 ## CMI-PB Pipeline
 https://whimsical.com/cmipb-codebase-pipeline-GzwfKYwE4gdVXmbwN4atAc
+![image](https://user-images.githubusercontent.com/6971734/203187931-491acdcc-a4a7-423b-a1e4-0ffad9f60b93.png)
 
 ## CMI-PB Batch Correction
 https://whimsical.com/batch-effect-adjustment-MtKsGX1hu3PMQHeBLbcjrY
